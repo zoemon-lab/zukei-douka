@@ -1,0 +1,27 @@
+{
+  "name": "ズケイドウカ｜動かして見る図形",
+  "short_name": "ズケイドウカ",
+  "description": "円周角の定理（中心角の半分・同じ弧なら等しい）、半円の弧と直角、三平方の定理（正方形の面積）、三角形の内角の和と外角、平行線と同位角・錯角、中点連結定理、三角形と比、等積変形、二等辺三角形の10場面。点をドラッグすると角度・長さ・面積がその",
+  "id": "/zukei-douka/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
